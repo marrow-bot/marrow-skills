@@ -57,7 +57,7 @@ launchctl list | grep marrow
     <string>com.marrow.checkqueue</string>
     <key>ProgramArguments</key>
     <array>
-        <string>/Users/marrow/genesis/workspace/check_queue.sh</string>
+        <string>/Users/marrow/workspace/check_queue.sh</string>
     </array>
     <key>StartCalendarInterval</key>
     <array>
@@ -67,9 +67,9 @@ launchctl list | grep marrow
         </dict>
     </array>
     <key>StandardOutPath</key>
-    <string>/Users/marrow/genesis/workspace/cron.log</string>
+    <string>/Users/marrow/workspace/cron.log</string>
     <key>StandardErrorPath</key>
-    <string>/Users/marrow/genesis/workspace/cron.log</string>
+    <string>/Users/marrow/workspace/cron.log</string>
 </dict>
 </plist>
 ```
@@ -85,8 +85,8 @@ curl -s -o /dev/null -w "%{http_code}" http://localhost:8765/
 ```
 
 ## 相关文件
-- scheduler.sh: /Users/marrow/genesis/workspace/scheduler.sh
-- cron.log: /Users/marrow/genesis/workspace/cron.log
+- scheduler.sh: /Users/marrow/workspace/scheduler.sh
+- cron.log: /Users/marrow/workspace/cron.log
 
 ## Usage
 When user wants to schedule tasks or set up automation.

@@ -13,7 +13,7 @@ skills/
 ├── handoff/         # Premium/Frequent collaboration handoff workflow
 ├── opencode-usage/  # Learn OpenCode CLI usage and best practices
 ├── scheduler/       # Manage scheduled tasks and macOS launchd
-└── task-queue/      # Check and process tasks from the genesis task queue
+└── task-queue/      # Check and process tasks from the marrow task queue
 ```
 
 ## Usage
@@ -40,7 +40,7 @@ cp -r skills/* ~/.config/opencode/skills/
 | `handoff` | Reliable collaboration between scout (frequent) and artisan (premium) agents |
 | `opencode-usage` | OpenCode CLI best practices, skills system, agent configuration |
 | `scheduler` | macOS launchd plist management, background service lifecycle |
-| `task-queue` | Parse and process tasks from the genesis task queue format |
+| `task-queue` | Parse and process tasks from the marrow task queue format |
 
 ## Contributing
 
